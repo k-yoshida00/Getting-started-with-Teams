@@ -49,7 +49,7 @@
 ### ファイル
 ![img](./image/01/06.png)
 
-「共有済み」から、このチャネルで共有されたファイルやSharePointファイル（[ファイル共有の研修資料](https://github.com/k-yoshida00/Getting-started-with-Microsoft-Forms)を参照）にアクセスできます。
+「共有済み」から、このチャネルで共有されたファイルやSharePointファイル（[ファイル共有の研修資料](https://github.com/k-yoshida00/Getting-started-with-OneDrive-and-SharePoint)を参照）にアクセスできます。
 
 
 ### タブ
